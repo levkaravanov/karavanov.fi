@@ -1,8 +1,8 @@
 ---
 title: "Nykyhetki"
-summary: "Opinnot Metropoliassa: 140 opintopistettä 240:stä on suoritettu. Osa-aikatyö Naistaxilla, oman DailyHero-projektin kehittäminen ja sivuston viimeisin päivitys: 8. heinäkuuta 2026."
+summary: "Opinnot Metropoliassa. Työ Full-stack Engineerinä Naistaxilla, oman DailyHero-projektin kehittäminen ja sivuston viimeisin päivitys: 6. joulukuuta 2026."
 ---
 
-Jatkan Software Engineering -opintojani Metropolia University of Applied Sciencesissa. Tällä hetkellä minulla on suoritettuna 140 opintopistettä 240:stä, ja se tuntuu jo selkeältä osalta matkaa kohti tutkintoa.
+Jatkan Software Engineering -opintojani Metropolia University of Applied Sciencesissa.
 
-Samalla työskentelen osa-aikaisena Front-end Developerina Naistaxilla ja jatkan oman DailyHero-projektini kehittämistä. Sivuston viimeisin päivitys tehtiin 8. heinäkuuta 2026. Haluan pitää tämän sivuston elävänä aikajanana, jota voin vähitellen täydentää uusilla projekteilla, opintojen vaiheilla ja kokemuksella.
+Lokakuusta 2026 lähtien työskentelen Full-stack Engineerinä Naistaxilla ja vastaan mobiilisovellusten kehityksestä, infrastruktuurista ja kehitystyön koordinoinnista. Jatkan myös oman DailyHero-projektini kehittämistä. Sivuston viimeisin päivitys tehtiin 6. joulukuuta 2026. Haluan pitää tämän sivuston elävänä aikajanana, jota voin vähitellen täydentää uusilla projekteilla, opintojen vaiheilla ja kokemuksella.

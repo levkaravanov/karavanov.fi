@@ -60,6 +60,11 @@ const headingLinks: Record<string, Record<string, { href: string; label: string 
 };
 
 const companyHeaderBySlug: Partial<Record<string, { alt: string; logoSrc: string; logoTone?: "mono"; name: string }>> = {
+  "2026-naistaxi-fullstack": {
+    alt: "Naistaxi",
+    logoSrc: "/media/naistaxi/logo.svg",
+    name: "Naistaxi",
+  },
   "2026-dailyhero-chatgpt-app": {
     alt: "OpenAI logo",
     logoSrc: "/media/timeline/2026-dailyhero-chatgpt-app/openai-blossom.svg",

@@ -25,8 +25,29 @@ export const timelineMeta = [
     slug: "2026-current-moment",
     year: 2026,
     kind: "education",
-    tags: ["Metropolia", "140/240 credits", "Site update"],
+    tags: ["Metropolia", "Site update"],
     featured: true,
+  },
+  {
+    slug: "2026-naistaxi-fullstack",
+    year: 2026,
+    kind: "practice",
+    tags: ["Naistaxi", "Full-stack", "Mobile apps", "Infrastructure", "Development coordination"],
+    featured: true,
+  },
+  {
+    slug: "2026-dailyhero-android",
+    year: 2026,
+    kind: "milestone",
+    tags: ["DailyHero", "Android", "Google Play"],
+    featured: true,
+    links: [
+      {
+        label: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=com.levkaravanov.dailyhero",
+        type: "demo",
+      },
+    ],
   },
   {
     slug: "2026-dailyhero-chatgpt-app",

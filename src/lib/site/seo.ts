@@ -6,7 +6,7 @@ export const siteUrl = "https://karavanov.fi";
 
 export const siteName = "Lev Karavanov";
 
-export const siteLastModified = "2026-07-03";
+export const siteLastModified = "2026-12-06";
 
 export const profileImage = "/media/profile/lev-karavanov-portrait.jpg";
 
